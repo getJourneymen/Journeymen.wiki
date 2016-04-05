@@ -3,7 +3,7 @@
 ## Getting Grunt and Node Modules Set-Up
 
 1. In root directory run cmd "npm install"
-2. Then run cmd "npm install --dev-g" (This will install grunt dependencies and nodemon globally. Not completely sure this command works. If it doesn't then take a look at the package.json and install the devDependencies manually with the -g flag.
+2. Then run cmd "sudo npm install --dev-g" (This will install grunt dependencies and nodemon globally. Not completely sure this command works. If it doesn't then take a look at the package.json and install the devDependencies manually with the -g flag.
 
 ## Grunt Commands
 
